@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
+chmod +x "$PWD/scripts/ld-lld-single-thread.sh"
 mkdir -p artifacts out
 exec > >(tee artifacts/build.log) 2>&1
 export PATH="$PWD/toolchain/clang/bin:$PATH"
