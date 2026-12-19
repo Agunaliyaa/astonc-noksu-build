@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "mode": "non-ksu-baseline-build-validation-only",
+  "kernel": {
+    "url": "https://github.com/AlphaDroid-devices/kernel_oneplus_sm8550.git",
+    "commit": "5c64d51d1fc59e7f2827af3274f190fd976f1dae",
+    "selection": "AlphaDroid alpha-16.2 non-KSU branch head (no KernelSU-Next submodule)"
+  },
+  "modules": {
+    "url": "https://github.com/AlphaDroid-devices/kernel_oneplus_sm8550-modules.git",
+    "commit": "ec68a1a262c7e348788b167806f843828fb3c5f5",
+    "selection": "last commit on alpha-16.2 before original kernel build time; original ROM manifest not yet available"
+  },
+  "devicetrees": {
+    "url": "https://github.com/AlphaDroid-devices/kernel_oneplus_sm8550-devicetrees.git",
+    "commit": "6166b760c96147bb24ba5e13410d2b8a448087e7",
+    "selection": "last commit on alpha-16.2 before original kernel build time; original ROM manifest not yet available"
+  },
+  "toolchain": {
+    "repository": "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86",
+    "commit": "531a564ba5426707dee226eccb19f104a7af5a5f",
+    "directory": "clang-r563880c",
+    "build": "14054515",
+    "revision": "r563880c",
+    "version": "21.0.0"
+  },
+  "baseline": {
+    "kernel_release": "5.15.197-ga62400d531bc",
+    "config_sha256": "04c3f8ada60cbc544533593061a817eb898bc396cee678b83744d1c158fc9550",
+    "build_timestamp": "Tue Sep 1 23:02:16 WEST 2026",
+    "source_date_epoch": 1788300136
+  }
+}
